@@ -1,11 +1,3 @@
-/* LD9: CSS stiliu kurimas ir naudojimas.
-   Modernus melynos / levandu spalvu dizainas. Pataisytas pagrindinis ekranas.
-   Sis failas turi buti prijungtas PO main.css ir cv-custom.css. */
-
-/* 1–2. Tipografija, kontrastas ir spalvos */
-/* Nauji sriftai: Plus Jakarta Sans (antrastems) ir Inter (tekstui).
-   Ju nuoroda ikelta index.html faile, virs pagrindiniu CSS stiliu. */
-
 :root {
   --default-font: 'Inter', 'Segoe UI', Arial, sans-serif;
   --heading-font: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
@@ -63,7 +55,6 @@ h6 { font-size: 15px; }
 }
 .resume .resume-item h5 { font-family: var(--default-font); font-size: 14px; color: #5550a9; font-weight: 700; }
 
-/* 3. Mygtukai su hover ir active busenomis */
 .btn, .hero .hero-cta {
   background: var(--ld9-primary);
   border: 2px solid var(--ld9-primary);
@@ -90,7 +81,6 @@ h6 { font-size: 15px; }
   box-shadow: 0 3px 10px rgba(91, 84, 201, .22);
 }
 
-/* 3. Nuorodos */
 main a:not(.btn), .footer a { color: #4a46b1; text-underline-offset: 3px; }
 main a:not(.btn):hover, .footer a:hover { color: #332c94; text-decoration: underline; }
 main a:not(.btn):focus-visible, .footer a:focus-visible,
@@ -99,7 +89,6 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   outline-offset: 4px;
 }
 
-/* 4. Sekciju tarpai ir turinio korteles */
 #about, #resume, #portfolio { padding-top: 85px; padding-bottom: 90px; }
 #about .section-title, #resume .section-title, #portfolio .section-title { padding-bottom: 46px; }
 #about .content {
@@ -141,7 +130,6 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
 #skills { background: #f8f9ff; }
 #portfolio { background: #f8f9ff; }
 
-/* 5a. Atskiras navigacijos komponento atnaujinimas */
 .navmenu a, .navmenu a:focus {
   background: #f0f1ff;
   color: var(--ld9-dark);
@@ -158,7 +146,6 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   box-shadow: 0 8px 20px rgba(91, 84, 201, .2);
 }
 
-/* 5b. Projektu zymos – nepriklausomas antras komponentas */
 #portfolio .project-tag {
   display: inline-block;
   background: #edecff;
@@ -172,7 +159,6 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   box-shadow: 0 2px 7px rgba(70, 65, 160, .045);
 }
 
-/* Papildoma 1. Nenumeruotas, numeruotas ir idetinis sarasai */
 .cv-list-card > ul, .cv-list-card > ol { list-style: none; padding-left: 0; margin: 10px 0 0; }
 .cv-list-card > ul > li { position: relative; padding: 9px 0 11px 37px; margin-bottom: 5px; }
 .cv-list-card > ul > li::before {
@@ -202,7 +188,6 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   font-size: 14px;
 }
 
-/* Papildoma 2. Lenteles antraste, zebra, hover, padding ir centravimas */
 .cv-service-table {
   width: 100%;
   border: 1px solid #dfe3f3;
@@ -243,9 +228,6 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   .btn, .hero .hero-cta { transition: none; }
 }
 
-
-/* LD9 papildymas: atskiras, įskaitomas pagrindinis ekranas.
-   Iliustracija nebėra fonas po tekstu. Tai du atskiri blokai. */
 .hero {
   --background-color: #f7f8ff;
   min-height: min(810px, 94vh);
@@ -329,8 +311,7 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   overflow: hidden;
   min-width: 0;
 }
-/* main.css visiems hero paveikslėliams nustato position:absolute;
-   šiuo atveju paveikslėlis turi būti įprastas, šalia teksto. */
+
 .hero .hero-visual img.hero-illustration {
   display: block;
   position: relative;
@@ -379,14 +360,9 @@ main a:not(.btn):focus-visible, .footer a:focus-visible,
   .hero .hero-visual { border-radius: 22px; }
 }
 
-/* Atsarginis matomumas: turinys lieka matomas net jei AOS animacija neužsikrauna. */
 [data-aos]:not(.aos-animate) { opacity: 1 !important; transform: none !important; }
 
 
-/* =============================================================
-   LD9 – profesionalus portfolio dizainas
-   Atnaujinama tik išvaizda; LD7 / LD8 turinys lieka nepakeistas.
-   ============================================================= */
 :root {
   --default-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --heading-font: 'Plus Jakarta Sans', 'Inter', -apple-system, 'Segoe UI', sans-serif;
@@ -412,7 +388,6 @@ body { background: #fff; font-size: 15px; -webkit-font-smoothing: antialiased; }
 main > section > .container, .footer > .container { max-width: 1200px; padding-left: 24px; padding-right: 24px; }
 section:not(.hero) { scroll-margin-top: 0; }
 
-/* Horizontali navigacija, nebe kairės pusės meniu. */
 #header.header {
   position: sticky; top: 0; left: 0; right: 0; bottom: auto;
   width: 100%; min-width: 0; height: 74px;
@@ -445,7 +420,7 @@ section:not(.hero) { scroll-margin-top: 0; }
 #navmenu li:last-child a:hover, #navmenu li:last-child a.active { background: #654bd2; border-color: #654bd2; }
 #header .header-toggle { display: none !important; }
 
-/* Pagrindinis ekranas – didelė tipografija ir atskira iliustracija. */
+
 #hero.hero {
   min-height: min(760px, calc(100svh - 74px));
   padding: clamp(72px, 9vw, 136px) 0;
@@ -493,7 +468,6 @@ section:not(.hero) { scroll-margin-top: 0; }
 #hero .hero-visual-caption { justify-content: flex-start; gap: 7px; padding: 13px 3px 1px; }
 #hero .hero-visual-caption span { color: #c7cfe3; background: #252e46; border: 1px solid #3c465f; font-size: 11px; font-weight: 600; border-radius: 6px; padding: 6px 10px; }
 
-/* Turinio skiltys – balta erdvė, aiški hierarchija. */
 main > section:not(.hero) { padding: 88px 0 94px; background: #fff; }
 #skills, #portfolio { background: #f6f7fb; }
 #services { background: #fff; }
@@ -548,7 +522,6 @@ main > section > .section-title { text-align: left; padding-bottom: 38px !import
 #preloader { display: none !important; }
 [data-aos]:not(.aos-animate) { opacity: 1 !important; transform: none !important; }
 
-/* Prisitaikymas mažiems ekranams. */
 @media (max-width: 1199px) {
   #header.header { height: 68px; padding: 0 24px; }
   #header .header-toggle { display: flex !important; position: absolute; top: 14px; right: 22px; border-radius: 9px; background: #262f47; color: #fff; }
@@ -585,10 +558,6 @@ main > section > .section-title { text-align: left; padding-bottom: 38px !import
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
-/* =============================================================
-   LD9 – NEON PORTFOLIO. Tamsi vientisa palete visoms skiltims.
-   Fonas: ../img/neon-wave.webp, iliustracija: ../img/cv-hero.svg.
-   ============================================================= */
 :root {
   color-scheme: dark;
   --background-color: #0c0b22;
@@ -710,173 +679,749 @@ main > section > .section-title { text-align:left; padding-bottom:30px !importan
     letter-spacing: 0;
 }
 
-/* ============================================================
-   LD10 – Grafikos objektų programavimas
-   Privalomos ir papildomos užduotys. Neoninio LD9 dizaino tęsinys.
-   ============================================================ */
 
-/* 1. Dvi naujos animacijos: įgūdžių ikonėlės ir projektų žymos.
-   0 %, 30 %, 60 %, 100 % – keturios būsenos.
-   Keičiamos transform ir color savybės. */
 @keyframes ld10SkillMotion {
-    0%   { transform: translateY(0) scale(1); color: #ce9bff; }
-    30%  { transform: translateY(-5px) scale(1.08); color: #f0d7ff; }
-    60%  { transform: translateY(0) scale(0.96); color: #a7b9ff; }
-    100% { transform: translateY(0) scale(1); color: #ce9bff; }
+    0% {
+        transform: translateY(0);
+        color: #b988ff;
+    }
+    30% {
+        transform: translateY(-8px);
+        color: #ffffff;
+    }
+    60% {
+        transform: translateY(-3px);
+        color: #8299ff;
+    }
+    100% {
+        transform: translateY(0);
+        color: #b988ff;
+    }
+}
+.cv-skill > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
 }
 
-#skills .cv-skill > i {
+.cv-skill > i::before {
+    display: block;
+    line-height: 1;
     animation: ld10SkillMotion 3s ease-in-out infinite;
 }
-#skills .row > div:nth-child(2) .cv-skill > i { animation-delay: 0.25s; }
-#skills .row > div:nth-child(3) .cv-skill > i { animation-delay: 0.5s; }
-#skills .row > div:nth-child(4) .cv-skill > i { animation-delay: 0.75s; }
+
 
 @keyframes ld10ProjectGlow {
-    0%, 100% { box-shadow: 0 0 5px #8951dc25; border-color: #593e89; }
-    50% { box-shadow: 0 0 15px #a76bff65; border-color: #b985ff; }
+    0%, 100% {
+        box-shadow: 0 0 5px #8954e025;
+        border-color: #593e89;
+    }
+    50% {
+        box-shadow: 0 0 20px #a855f780;
+        border-color: #c084fc;
+    }
 }
 
 #portfolio .project-tag {
-    animation: ld10ProjectGlow 3.4s ease-in-out infinite;
+    animation: ld10ProjectGlow 3s infinite;
 }
 
-/* 2. Tik CSS sukurtas krovimo indikatorius prie paslaugų lentelės.
-   Tai dekoracija, o ne realaus duomenų krovimo būsena. */
+
+
 @keyframes ld10Spinner {
-    from { transform: rotate(0deg); }
-    to   { transform: rotate(360deg); }
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
-#services > .container > h3.cv-subheading::after {
+#services > .container:not(.section-title) > .cv-subheading:first-child::after {
     content: "";
     display: inline-block;
-    width: 21px;
-    height: 21px;
-    margin-left: 13px;
+    width: 23px;
+    height: 23px;
+    margin-left: 15px;
     vertical-align: middle;
-    border: 2px solid #554078;
-    border-top-color: #e4b8ff;
-    border-right-color: #a06cff;
+    border: 3px solid #39265e;
+    border-top-color: #d8a4ff;
     border-radius: 50%;
-    box-shadow: 0 0 10px #9a5dff35;
-    animation: ld10Spinner 1.2s linear infinite;
-    pointer-events: none;
+    animation: ld10Spinner 1s linear infinite;
 }
 
-/* 3. Antraščių dekoracijos: judanti linija ir švytintis taškas.
-   Abu pseudo-elementai animuojami, HTML nekeičiamas. */
-@keyframes ld10TitleLine {
-    0%, 100% { transform: scaleX(1); opacity: 0.8; }
-    50% { transform: scaleX(1.7); opacity: 1; }
-}
-@keyframes ld10TitleDot {
-    0%, 100% { transform: translateX(0) scale(0.85); opacity: 0.7; }
-    50% { transform: translateX(30px) scale(1.2); opacity: 1; }
+
+@keyframes ld10HeadingLine {
+    0%, 100% {
+        transform: scaleX(1);
+        opacity: 0.7;
+    }
+    50% {
+        transform: scaleX(1.5);
+        opacity: 1;
+    }
 }
 
-main .section-title h2 {
-    position: relative;
-    padding-bottom: 17px;
-}
-main .section-title h2::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: auto;
-    bottom: 1px;
-    width: 43px;
-    height: 3px;
-    margin: 0;
-    border-radius: 4px;
-    background: linear-gradient(90deg, #6d52ef, #d19bff);
+.section-title h2::after {
     transform-origin: left center;
-    animation: ld10TitleLine 3s ease-in-out infinite;
-    pointer-events: none;
+    animation: ld10HeadingLine 3s ease-in-out infinite;
 }
-main .section-title h2::before {
+
+
+@keyframes ld10HeadingDot {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+.section-title h2::before {
     content: "";
     position: absolute;
     display: block;
-    left: 53px;
+    width: 7px;
+    height: 7px;
+    left: 76px;
     right: auto;
-    bottom: 0;
-    width: 5px;
-    height: 5px;
+    bottom: -2px;
     margin: 0;
+    background: #d8a4ff;
     border-radius: 50%;
-    background: #e0b7ff;
-    box-shadow: 0 0 11px #b57aff;
-    animation: ld10TitleDot 3s ease-in-out infinite;
-    pointer-events: none;
+    box-shadow: 0 0 12px #c084fc;
+    animation: ld10HeadingDot 3s infinite;
 }
 
-/* Papildoma 1. Animuotas gradientinis „Paslaugų“ fonas. */
-@keyframes ld10ServicesGradient {
-    0%, 100% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
+
+@keyframes ld10Gradient {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
 }
 
-main > #services.section {
-    background: linear-gradient(120deg, #100e27, #201342, #17234a, #100e27);
+#services {
+    background: linear-gradient(
+        120deg,
+        #0d0b24,
+        #241344,
+        #101b40,
+        #170e30
+    );
     background-size: 300% 300%;
-    animation: ld10ServicesGradient 12s ease-in-out infinite;
+    animation: ld10Gradient 12s ease infinite;
 }
 
-/* Papildoma 2. Dvi CSS figūros „Apie“ skiltyje.
-   Apačioje paliekama vieta figūroms, kad neuždengtų iliustracijos. */
-@keyframes ld10CircleFloat {
-    0%, 100% { transform: translate(-50%, 0) scale(1); }
-    50% { transform: translate(-50%, -6px) scale(1.12); }
-}
-@keyframes ld10SquareRotate {
-    0%   { transform: translate(-50%, 0) rotate(0deg); }
-    50%  { transform: translate(-50%, -5px) rotate(180deg); }
-    100% { transform: translate(-50%, 0) rotate(360deg); }
-}
 
-#about .row > .col-lg-5 {
+#about .col-lg-5 {
     position: relative;
-    padding-bottom: 68px;
+    padding-bottom: 75px;
 }
-#about .row > .col-lg-5::before,
-#about .row > .col-lg-5::after {
+
+#about .col-lg-5::before,
+#about .col-lg-5::after {
     content: "";
     position: absolute;
-    display: block;
-    bottom: 15px;
-    width: 29px;
-    height: 29px;
+    bottom: 20px;
+    width: 32px;
+    height: 32px;
     pointer-events: none;
 }
-#about .row > .col-lg-5::before {
-    left: calc(50% - 33px);
-    border: 2px solid #c293ff;
-    border-radius: 50%;
-    background: #8d5be733;
-    box-shadow: 0 0 15px #b075ff55;
-    animation: ld10CircleFloat 3s ease-in-out infinite;
-}
-#about .row > .col-lg-5::after {
-    left: calc(50% + 33px);
-    border: 2px solid #a1a8ff;
-    border-radius: 5px;
-    background: #6d52ef33;
-    box-shadow: 0 0 15px #7869ff66;
-    animation: ld10SquareRotate 5s ease-in-out infinite;
+
+
+@keyframes ld10Circle {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
 }
 
-/* Prieinamumas: išjungti naujas animacijas, jei naudotojas
-   operacinėje sistemoje pasirinko sumažintą judėjimą. */
+#about .col-lg-5::before {
+    left: calc(50% - 50px);
+    border-radius: 50%;
+    border: 2px solid #c084fc;
+    background: #392065;
+    box-shadow: 0 0 18px #a855f780;
+    animation: ld10Circle 3s ease-in-out infinite;
+}
+
+
+@keyframes ld10Square {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#about .col-lg-5::after {
+    left: calc(50% + 15px);
+    border-radius: 6px;
+    border: 2px solid #818cf8;
+    background: #242450;
+    box-shadow: 0 0 18px #6366f180;
+    animation: ld10Square 5s linear infinite;
+}
+
+
+@keyframes ld10ScrollReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main .ld10-reveal {
+    animation: ld10ScrollReveal 0.8s ease-out;
+}
+
+
 @media (prefers-reduced-motion: reduce) {
-    #skills .cv-skill > i,
+    .cv-skill > i::before,
     #portfolio .project-tag,
-    #services > .container > h3.cv-subheading::after,
-    main .section-title h2::before,
-    main .section-title h2::after,
-    main > #services.section,
-    #about .row > .col-lg-5::before,
-    #about .row > .col-lg-5::after {
+    .section-title h2::before,
+    .section-title h2::after,
+    #services,
+    #services .cv-subheading::after,
+    #about .col-lg-5::before,
+    #about .col-lg-5::after,
+    main .ld10-reveal {
         animation: none !important;
     }
+}
+
+@keyframes ld10Diamond {
+    0% {
+        transform: rotate(45deg);
+        border-color: #c084fc;
+        box-shadow: 0 0 8px #a855f7;
+    }
+    50% {
+        transform: rotate(225deg);
+        border-color: #818cf8;
+        box-shadow: 0 0 18px #6366f1;
+    }
+    100% {
+        transform: rotate(405deg);
+        border-color: #c084fc;
+        box-shadow: 0 0 8px #a855f7;
+    }
+}
+
+#services > .container:not(.section-title) > .cv-subheading:first-child::after {
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    border: 2px solid #c084fc;
+    border-radius: 4px;
+    background: #a855f733;
+    animation: ld10Diamond 3s linear infinite;
+}
+
+/* LD10 – futuristinės figūros */
+
+#about .col-lg-5 {
+    padding-bottom: 110px;
+}
+
+/* Neoninė planeta */
+
+#about .col-lg-5::before {
+    width: 52px;
+    height: 52px;
+    left: calc(50% - 85px);
+    bottom: 30px;
+    border-radius: 50%;
+    border: 2px solid #c084fc;
+    background: radial-gradient(
+        circle at 30% 25%,
+        #f3d9ff,
+        #a855f7 35%,
+        #30116b 85%
+    );
+    box-shadow: 0 0 25px #a855f7;
+    animation: neonPlanet 4s ease-in-out infinite;
+}
+
+@keyframes neonPlanet {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 0 15px #a855f7;
+    }
+    25% {
+        transform: translateY(-10px) scale(1.05);
+    }
+    50% {
+        transform: translateY(-18px) scale(1.1);
+        box-shadow: 0 0 35px #c084fc;
+    }
+    75% {
+        transform: translateY(-8px) scale(1.05);
+    }
+}
+
+#about .col-lg-5::after {
+    width: 60px;
+    height: 60px;
+    left: calc(50% + 25px);
+    bottom: 26px;
+    border: none;
+    border-radius: 0;
+    clip-path: polygon(
+        50% 0%, 100% 25%, 100% 75%,
+        50% 100%, 0% 75%, 0% 25%
+    );
+    background: conic-gradient(
+        #c084fc,
+        #6366f1,
+        #38bdf8,
+        #a855f7,
+        #c084fc
+    );
+    animation: neonHexagon 6s linear infinite;
+}
+
+@keyframes neonHexagon {
+    0% {
+        transform: rotate(0deg) scale(0.9);
+        filter: brightness(1);
+    }
+    25% {
+        transform: rotate(90deg) scale(1);
+        filter: brightness(1.3);
+    }
+    50% {
+        transform: rotate(180deg) scale(1.1);
+        filter: brightness(1.5);
+    }
+    75% {
+        transform: rotate(270deg) scale(1);
+        filter: brightness(1.3);
+    }
+    100% {
+        transform: rotate(360deg) scale(0.9);
+        filter: brightness(1);
+    }
+}
+
+
+#about .col-lg-5 {
+    position: relative;
+    padding-bottom: 125px;
+}
+
+
+#about .col-lg-5::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 72px;
+    height: 72px;
+    left: calc(50% - 36px);
+    bottom: 30px;
+
+    border-radius: 35%;
+    border: 2px solid #c084fc;
+    clip-path: none;
+
+    background:
+        radial-gradient(ellipse closest-side,
+            #f3d9ff 85%, transparent 100%)
+            30% 32% / 10px 12px no-repeat,
+
+        radial-gradient(ellipse closest-side,
+            #f3d9ff 85%, transparent 100%)
+            70% 32% / 10px 12px no-repeat,
+
+        radial-gradient(ellipse 50% 100% at 50% 0%,
+            transparent 62%, #f3d9ff 68% 88%,
+            transparent 95%)
+            center 75% / 28px 14px no-repeat,
+
+        linear-gradient(135deg, #6540a0, #291743);
+
+    box-shadow: 0 0 25px #a855f780;
+    pointer-events: none;
+
+    animation:
+        ld10HappyMotion 3s ease-in-out infinite,
+        ld10HappyFace 4s ease-in-out infinite;
+}
+
+
+@keyframes ld10HappyMotion {
+    0%, 100% {
+        transform: translateY(0) rotate(-6deg);
+    }
+
+    25% {
+        transform: translateY(-8px) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(6deg);
+    }
+
+    75% {
+        transform: translateY(-6px) rotate(0deg);
+    }
+}
+
+
+@keyframes ld10HappyFace {
+    0%, 100% {
+        background-size:
+            10px 12px, 10px 12px,
+            28px 14px, 100% 100%;
+
+        background-position:
+            30% 32%, 70% 32%, 50% 75%, center;
+    }
+
+    25% {
+        background-size:
+            10px 12px, 10px 12px,
+            38px 21px, 100% 100%;
+
+        background-position:
+            38% 32%, 78% 32%, 50% 75%, center;
+    }
+
+    44% {
+        background-size:
+            10px 12px, 10px 12px,
+            38px 21px, 100% 100%;
+
+        background-position:
+            30% 32%, 70% 32%, 50% 75%, center;
+    }
+
+    47% {
+        background-size:
+            10px 1px, 10px 1px,
+            38px 21px, 100% 100%;
+
+        background-position:
+            30% 32%, 70% 32%, 50% 75%, center;
+    }
+
+    50% {
+        background-size:
+            10px 12px, 10px 12px,
+            38px 21px, 100% 100%;
+    }
+
+    75% {
+        background-size:
+            10px 12px, 10px 12px,
+            32px 18px, 100% 100%;
+
+        background-position:
+            22% 32%, 62% 32%, 50% 75%, center;
+    }
+}
+
+
+/* Pašaliname seną figūrą po paveikslėliu */
+
+#about .col-lg-5::after {
+    content: none;
+    display: none;
+}
+
+
+#about .content::after {
+    content: "";
+    position: static;
+    display: block;
+    width: 44px;
+    height: 28px;
+
+    margin-top: 65px;
+    margin-bottom: 25px;
+    margin-left: 34%;
+
+    background: linear-gradient(
+        135deg,
+        #e9c5ff,
+        #8b5cf6
+    );
+
+    border: none;
+
+    clip-path: polygon(
+        0% 78%,
+        50% 0%,
+        100% 78%,
+        84% 100%,
+        50% 45%,
+        16% 100%
+    );
+
+    pointer-events: none;
+    animation: spiralUp 2.4s linear infinite;
+}
+
+
+@keyframes spiralUp {
+    0% {
+        transform: perspective(350px)
+                   translate(0, 20px)
+                   rotateY(0deg);
+        opacity: 0;
+    }
+
+    25% {
+        transform: perspective(350px)
+                   translate(12px, 5px)
+                   rotateY(90deg);
+        opacity: 1;
+    }
+
+    50% {
+        transform: perspective(350px)
+                   translate(0, -10px)
+                   rotateY(180deg);
+        opacity: 1;
+    }
+
+    75% {
+        transform: perspective(350px)
+                   translate(-12px, -25px)
+                   rotateY(270deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: perspective(350px)
+                   translate(0, -40px)
+                   rotateY(360deg);
+        opacity: 0;
+    }
+}
+
+
+@media (max-width: 991px) {
+    #about .content::after {
+        margin-left: calc(50% - 22px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #about .col-lg-5::before,
+    #about .content::after {
+        animation: none !important;
+    }
+}
+
+/* LD10 – šokinėjanti euro moneta */
+
+#services > .container:not(.section-title) > .cv-subheading:first-child::after {
+    animation: ld10MoneyBounce 2s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+@keyframes ld10MoneyBounce {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 0 10px #a855f7;
+    }
+
+    15% {
+        transform: translateY(0) scale(1.15, 0.8);
+    }
+
+    35% {
+        transform: translateY(-25px) rotate(-20deg);
+        box-shadow: 0 0 25px #c084fc;
+    }
+
+    55% {
+        transform: translateY(-15px) rotate(20deg);
+    }
+
+    75% {
+        transform: translateY(0) scale(1.2, 0.8);
+    }
+
+    85% {
+        transform: translateY(-5px) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #services .cv-subheading::after {
+        animation: none !important;
+    }
+}
+
+/* LD10 – šokinėjanti euro moneta */
+
+#services > .container:not(.section-title) > .cv-subheading:first-child::after {
+    content: "€";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+    margin-left: 20px;
+    vertical-align: middle;
+
+    font-size: 23px;
+    font-weight: 800;
+    color: #e9c5ff;
+
+    border: 2px solid #c084fc;
+    border-radius: 50%;
+    clip-path: none;
+
+    background: linear-gradient(
+        135deg, #55318c, #24133f
+    );
+
+    box-shadow: 0 0 15px #a855f780;
+
+    transform-origin: center bottom;
+    animation: ld10MoneyBounce 2s ease-in-out infinite;
+}
+
+/* Pašaliname papildomą orbitą, jeigu ji buvo pridėta */
+
+#services > .container:not(.section-title) > .cv-subheading:first-child::before {
+    content: none;
+    display: none;
+}
+
+
+@keyframes ld10MoneyBounce {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 0 10px #a855f7;
+    }
+
+    15% {
+        transform: translateY(0) scale(1.15, 0.8);
+    }
+
+    35% {
+        transform: translateY(-25px) rotate(-20deg);
+        box-shadow: 0 0 25px #c084fc;
+    }
+
+    55% {
+        transform: translateY(-15px) rotate(20deg);
+    }
+
+    75% {
+        transform: translateY(0) scale(1.2, 0.8);
+    }
+
+    85% {
+        transform: translateY(-5px) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #services .cv-subheading::after {
+        animation: none !important;
+    }
+}
+
+
+body {
+    word-spacing: 2px;
+    letter-spacing: 0.3px;
+}
+
+
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
+    letter-spacing: 0.2px !important;
+    word-spacing: 3px !important;
+    line-height: 1.3 !important;
+}
+
+
+main p,
+main li {
+    letter-spacing: 0.3px !important;
+    word-spacing: 2px !important;
+    line-height: 1.9 !important;
+}
+
+
+main p {
+    margin-bottom: 18px;
+}
+
+
+.cv-service-table th,
+.cv-service-table td {
+    letter-spacing: 0.3px;
+    word-spacing: 2px;
+    line-height: 1.8;
+}
+
+
+#navmenu a {
+    letter-spacing: 0.3px;
+    word-spacing: 2px;
+}
+
+
+.cv-project p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+#hero h1 {
+    font-size: clamp(24px, 5.2vw, 72px) !important;
+    word-spacing: 8px !important;
+    letter-spacing: -0.5px !important;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    line-height: 1.2 !important;
+    max-width: 100% !important;
+}
+
+
+#hero p {
+    word-spacing: 5px !important;
+}
+
+#hero .typed {
+    word-spacing: 5px !important;
+}
+
+main p,
+main li,
+#hero p,
+.cv-service-table td {
+    word-spacing: 1px !important;
+    letter-spacing: 0.1px !important;
+    line-height: 1.7 !important;
+}
+
+main p {
+    margin-bottom: 15px;
 }
