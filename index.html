@@ -4,17 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Asmeninė Jaromir Koženevski CV svetainė – studijos, patirtis ir mokomieji projektai." name="description"/>
-<title>Jaromir Koženevski | CV</title>
-<link href="assets/img/favicon.png" rel="icon"/>
+<meta content="Asmeninė Jaromir  Koženevski CV svetainė – studijos, patirtis ir mokomieji projektai." name="description"/>
+<title>Jaromir Koženevski – asmeninė CV svetainė</title>
+<link href="assets/img/jk-icon.png?v=3" rel="icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Raleway:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
 <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"/>
 <link href="assets/vendor/aos/aos.css" rel="stylesheet"/>
 <link href="assets/css/main.css" rel="stylesheet"/>
 <link href="assets/css/cv-custom.css" rel="stylesheet"/>
+<link href="assets/css/custom.css" rel="stylesheet"/>
 </head>
 <body class="index-page">
 <header class="header d-flex flex-column justify-content-center" id="header">
@@ -32,14 +33,26 @@
 </header>
 <main class="main">
 <section class="hero section light-background" id="hero">
-<img alt="Programavimo ir technologijų iliustracija" class="hero-bg" src="assets/img/cv-hero.svg"/>
-<div class="container" data-aos="zoom-out"><div class="row justify-content-start"><div class="col-lg-8">
+<div class="container hero-container" data-aos="fade-up">
+<div class="hero-layout">
+<div class="hero-content">
 <span class="eyebrow">ASMENINĖ CV SVETAINĖ</span>
-<h2>Jaromir Koženevski</h2>
-<p>VILNIUS TECH studentas <span class="typed" data-typed-items="Dirbtinio intelekto sistemos, Programavimas, Technologijos">Dirbtinio intelekto sistemos</span></p>
+<h1 class="hero-title">Jaromir&nbsp;Koženevski</h1>
+<p class="hero-role">VILNIUS TECH studentas<br/>
+<span class="typed" data-typed-items="Dirbtinio intelekto sistemos, Programavimas, Technologijos">Dirbtinio intelekto sistemos</span>
+</p>
 <p class="hero-description">Domiuosi dirbtiniu intelektu, programavimu ir naujomis technologijomis. Čia pristatau savo studijas, patirtį bei mokomuosius projektus.</p>
-<a class="btn btn-primary hero-cta" href="#about">Sužinoti daugiau <i class="bi bi-arrow-down"></i></a>
-</div></div></div>
+<div class="hero-actions">
+<a class="btn btn-primary hero-cta" href="#about">Sužinoti daugiau <i aria-hidden="true" class="bi bi-arrow-down"></i></a>
+<a class="btn hero-secondary" href="#portfolio">Mano projektai <i aria-hidden="true" class="bi bi-arrow-right"></i></a>
+</div>
+</div>
+<div class="hero-visual">
+<img alt="Kompiuterio ekrano iliustracija, vaizduojanti programavimą ir technologijas" class="hero-illustration" height="750" src="assets/img/cv-hero.svg" width="1200"/>
+<div aria-hidden="true" class="hero-visual-caption"><span><i class="bi bi-code-slash"></i> Programavimas</span><span><i class="bi bi-stars"></i> Technologijos</span></div>
+</div>
+</div>
+</div>
 </section>
 <section class="about section" id="about">
 <div class="container section-title" data-aos="fade-up"><h2>Apie mane</h2><p>Trumpai apie mano kryptį ir pomėgius.</p></div>
@@ -75,7 +88,7 @@
 </section>
 <section class="portfolio section light-background" id="portfolio">
 <div class="container section-title" data-aos="fade-up"><h2>Projektai</h2><p>Mano MATLAB 4 laboratorinio darbo 3D grafikų pavyzdžiai.</p></div>
-<div class="container"><div class="row gy-4"><div class="col-lg-4" data-aos="fade-up" data-aos-delay="0"><article class="cv-project cv-project-photo"><img alt="MATLAB LD4 sinusinio trimačio paviršiaus grafikas" height="675" loading="lazy" src="assets/img/ld4-sinusinis-pavirsius.jpg" width="1200"/><h3>Sinusinis trimatis paviršius</h3><p>LD4 – f(x,y) = sin(x² + y²). Trimatė funkcija su spalvų perėjimais ir pasirinktu žiūrėjimo kampu.</p><span class="project-tag">MATLAB / 4 LD</span></article></div><div class="col-lg-4" data-aos="fade-up" data-aos-delay="100"><article class="cv-project cv-project-photo"><img alt="MATLAB LD4 3D paraboloido grafikas" height="675" loading="lazy" src="assets/img/ld4-paraboloidas.jpg" width="1200"/><h3>Paraboloidas</h3><p>LD4 – f(x,y) = 1 − 2x² − 3y². Žemyn atvertas paviršius, kuriame didžiausia reikšmė centre.</p><span class="project-tag">MATLAB / 4 LD</span></article></div><div class="col-lg-4" data-aos="fade-up" data-aos-delay="200"><article class="cv-project cv-project-photo"><img alt="MATLAB LD4 mėlyno permatomo trimačio paviršiaus grafikas" height="675" loading="lazy" src="assets/img/ld4-permatomas-pavirsius.jpg" width="1200"/><h3>Permatomas mėlynas paviršius</h3><p>LD4 papildoma užduotis – z(x,y) = 1 − (x² + y²). Mėlynas paviršius su skaidrumu.</p><span class="project-tag">MATLAB / 4 LD</span></article></div></div></div>
+<div class="container"><div class="row gy-4"><div class="col-lg-4" data-aos="fade-up" data-aos-delay="0"><article class="cv-project cv-project-photo"><img alt="MATLAB LD4 sinusinio trimačio paviršiaus grafikas" height="675" loading="eager" src="assets/img/ld4-sinusinis-pavirsius.jpg" width="1200"/><h3>Sinusinis trimatis paviršius</h3><p>LD4 – f(x,y) = sin(x² + y²). Trimatė funkcija su spalvų perėjimais ir pasirinktu žiūrėjimo kampu.</p><span class="project-tag">MATLAB / 4 LD</span></article></div><div class="col-lg-4" data-aos="fade-up" data-aos-delay="100"><article class="cv-project cv-project-photo"><img alt="MATLAB LD4 3D paraboloido grafikas" height="675" loading="eager" src="assets/img/ld4-paraboloidas.jpg" width="1200"/><h3>Paraboloidas</h3><p>LD4 – f(x,y) = 1 − 2x² − 3y². Žemyn atvertas paviršius, kuriame didžiausia reikšmė centre.</p><span class="project-tag">MATLAB / 4 LD</span></article></div><div class="col-lg-4" data-aos="fade-up" data-aos-delay="200"><article class="cv-project cv-project-photo"><img alt="MATLAB LD4 mėlyno permatomo trimačio paviršiaus grafikas" height="675" loading="eager" src="assets/img/ld4-permatomas-pavirsius.jpg" width="1200"/><h3>Permatomas mėlynas paviršius</h3><p>LD4 papildoma užduotis – z(x,y) = 1 − (x² + y²). Mėlynas paviršius su skaidrumu.</p><span class="project-tag">MATLAB / 4 LD</span></article></div></div></div>
 </section><section class="services section" id="services">
 <div class="container section-title" data-aos="fade-up"><h2>Paslaugos</h2><p>Mokomieji technologijų ir programavimo paslaugų pavyzdžiai.</p></div>
 <div class="container" data-aos="fade-up">
@@ -94,13 +107,13 @@
 <div class="row gy-4">
 <div class="col-lg-6"><div class="cv-media-card"><h4>Vaizdo įrašas apie darbą kompiuteriu</h4>
 <video aria-label="Rašymas kompiuterio klaviatūra" controls="" playsinline="" poster="assets/img/cv-hero.svg" preload="metadata">
-<source src="assets/media/pexels-keyboard.mp4" type="video/mp4"/>
+<source src="assets/media/pexels-keyboard.mp4" type="video/mp4"/><source src="https://raw.githubusercontent.com/flkrqz/flkrqz.github.io/db96fdf6a4f0a42bcd2d0665f5d220c10cc1e470/assets/media/pexels-keyboard.mp4" type="video/mp4"/>
  Jūsų naršyklė nepalaiko HTML vaizdo įrašų.
  </video><p class="cv-source">Šaltinis: <a href="https://www.pexels.com/video/person-is-typing-using-computer-keyboard-7534244/" rel="noopener noreferrer" target="_blank">Pexels</a></p></div></div>
 <div class="col-lg-6"><div class="cv-media-card"><h4>YouTube įrašas</h4><div class="cv-iframe"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/f8_uF_IDV50" title="YouTube vaizdo įrašas apie technologijas"></iframe></div>
-<p class="cv-source">Šaltinis: <a href="https://www.youtube.com/watch?v=BoUVlhtqiAw" rel="noopener noreferrer" target="_blank">YouTube</a></p></div></div>
+<p class="cv-source">Šaltinis: <a href="https://www.youtube.com/watch?v=f8_uF_IDV50" rel="noopener noreferrer" target="_blank">YouTube</a></p></div></div>
 <div class="col-12"><div class="cv-media-card"><h4>Laikrodžio tiksėjimo garso įrašas</h4>
-<audio aria-label="Kvarcinio laikrodžio tiksėjimas" controls="" preload="none"><source src="assets/media/quartz-clock.mp3" type="audio/mpeg"/>Jūsų naršyklė nepalaiko garso įrašų.</audio>
+<audio aria-label="Kvarcinio laikrodžio tiksėjimas" controls="" preload="none"><source src="assets/media/quartz-clock.mp3" type="audio/mpeg"/><source src="https://raw.githubusercontent.com/flkrqz/flkrqz.github.io/db96fdf6a4f0a42bcd2d0665f5d220c10cc1e470/assets/media/quartz-clock.mp3" type="audio/mpeg"/>Jūsų naršyklė nepalaiko garso įrašų.</audio>
 <p class="cv-source">Šaltinis: <a href="https://pixabay.com/sound-effects/quartz-clock-ticking-one-minute-253102/" rel="noopener noreferrer" target="_blank">Pixabay</a></p></div></div>
 </div></div>
 </div></section>
@@ -120,6 +133,6 @@
 <script src="assets/vendor/typed.js/typed.umd.js"></script>
 <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/vendor/waypoints/noframework.waypoints.js"></script><script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script><script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script><script src="assets/vendor/swiper/swiper-bundle.min.js"></script><script src="assets/js/main.js"></script>
 </body>
 </html>
