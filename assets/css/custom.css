@@ -709,3 +709,174 @@ main > section > .section-title { text-align:left; padding-bottom:30px !importan
     word-spacing: 4px;
     letter-spacing: 0;
 }
+
+/* ============================================================
+   LD10 – Grafikos objektų programavimas
+   Privalomos ir papildomos užduotys. Neoninio LD9 dizaino tęsinys.
+   ============================================================ */
+
+/* 1. Dvi naujos animacijos: įgūdžių ikonėlės ir projektų žymos.
+   0 %, 30 %, 60 %, 100 % – keturios būsenos.
+   Keičiamos transform ir color savybės. */
+@keyframes ld10SkillMotion {
+    0%   { transform: translateY(0) scale(1); color: #ce9bff; }
+    30%  { transform: translateY(-5px) scale(1.08); color: #f0d7ff; }
+    60%  { transform: translateY(0) scale(0.96); color: #a7b9ff; }
+    100% { transform: translateY(0) scale(1); color: #ce9bff; }
+}
+
+#skills .cv-skill > i {
+    animation: ld10SkillMotion 3s ease-in-out infinite;
+}
+#skills .row > div:nth-child(2) .cv-skill > i { animation-delay: 0.25s; }
+#skills .row > div:nth-child(3) .cv-skill > i { animation-delay: 0.5s; }
+#skills .row > div:nth-child(4) .cv-skill > i { animation-delay: 0.75s; }
+
+@keyframes ld10ProjectGlow {
+    0%, 100% { box-shadow: 0 0 5px #8951dc25; border-color: #593e89; }
+    50% { box-shadow: 0 0 15px #a76bff65; border-color: #b985ff; }
+}
+
+#portfolio .project-tag {
+    animation: ld10ProjectGlow 3.4s ease-in-out infinite;
+}
+
+/* 2. Tik CSS sukurtas krovimo indikatorius prie paslaugų lentelės.
+   Tai dekoracija, o ne realaus duomenų krovimo būsena. */
+@keyframes ld10Spinner {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+#services > .container > h3.cv-subheading::after {
+    content: "";
+    display: inline-block;
+    width: 21px;
+    height: 21px;
+    margin-left: 13px;
+    vertical-align: middle;
+    border: 2px solid #554078;
+    border-top-color: #e4b8ff;
+    border-right-color: #a06cff;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #9a5dff35;
+    animation: ld10Spinner 1.2s linear infinite;
+    pointer-events: none;
+}
+
+/* 3. Antraščių dekoracijos: judanti linija ir švytintis taškas.
+   Abu pseudo-elementai animuojami, HTML nekeičiamas. */
+@keyframes ld10TitleLine {
+    0%, 100% { transform: scaleX(1); opacity: 0.8; }
+    50% { transform: scaleX(1.7); opacity: 1; }
+}
+@keyframes ld10TitleDot {
+    0%, 100% { transform: translateX(0) scale(0.85); opacity: 0.7; }
+    50% { transform: translateX(30px) scale(1.2); opacity: 1; }
+}
+
+main .section-title h2 {
+    position: relative;
+    padding-bottom: 17px;
+}
+main .section-title h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: auto;
+    bottom: 1px;
+    width: 43px;
+    height: 3px;
+    margin: 0;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #6d52ef, #d19bff);
+    transform-origin: left center;
+    animation: ld10TitleLine 3s ease-in-out infinite;
+    pointer-events: none;
+}
+main .section-title h2::before {
+    content: "";
+    position: absolute;
+    display: block;
+    left: 53px;
+    right: auto;
+    bottom: 0;
+    width: 5px;
+    height: 5px;
+    margin: 0;
+    border-radius: 50%;
+    background: #e0b7ff;
+    box-shadow: 0 0 11px #b57aff;
+    animation: ld10TitleDot 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+/* Papildoma 1. Animuotas gradientinis „Paslaugų“ fonas. */
+@keyframes ld10ServicesGradient {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+main > #services.section {
+    background: linear-gradient(120deg, #100e27, #201342, #17234a, #100e27);
+    background-size: 300% 300%;
+    animation: ld10ServicesGradient 12s ease-in-out infinite;
+}
+
+/* Papildoma 2. Dvi CSS figūros „Apie“ skiltyje.
+   Apačioje paliekama vieta figūroms, kad neuždengtų iliustracijos. */
+@keyframes ld10CircleFloat {
+    0%, 100% { transform: translate(-50%, 0) scale(1); }
+    50% { transform: translate(-50%, -6px) scale(1.12); }
+}
+@keyframes ld10SquareRotate {
+    0%   { transform: translate(-50%, 0) rotate(0deg); }
+    50%  { transform: translate(-50%, -5px) rotate(180deg); }
+    100% { transform: translate(-50%, 0) rotate(360deg); }
+}
+
+#about .row > .col-lg-5 {
+    position: relative;
+    padding-bottom: 68px;
+}
+#about .row > .col-lg-5::before,
+#about .row > .col-lg-5::after {
+    content: "";
+    position: absolute;
+    display: block;
+    bottom: 15px;
+    width: 29px;
+    height: 29px;
+    pointer-events: none;
+}
+#about .row > .col-lg-5::before {
+    left: calc(50% - 33px);
+    border: 2px solid #c293ff;
+    border-radius: 50%;
+    background: #8d5be733;
+    box-shadow: 0 0 15px #b075ff55;
+    animation: ld10CircleFloat 3s ease-in-out infinite;
+}
+#about .row > .col-lg-5::after {
+    left: calc(50% + 33px);
+    border: 2px solid #a1a8ff;
+    border-radius: 5px;
+    background: #6d52ef33;
+    box-shadow: 0 0 15px #7869ff66;
+    animation: ld10SquareRotate 5s ease-in-out infinite;
+}
+
+/* Prieinamumas: išjungti naujas animacijas, jei naudotojas
+   operacinėje sistemoje pasirinko sumažintą judėjimą. */
+@media (prefers-reduced-motion: reduce) {
+    #skills .cv-skill > i,
+    #portfolio .project-tag,
+    #services > .container > h3.cv-subheading::after,
+    main .section-title h2::before,
+    main .section-title h2::after,
+    main > #services.section,
+    #about .row > .col-lg-5::before,
+    #about .row > .col-lg-5::after {
+        animation: none !important;
+    }
+}

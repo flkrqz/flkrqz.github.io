@@ -227,3 +227,30 @@
   document.addEventListener('scroll', navmenuScrollspy);
 
 })();
+
+
+if ("IntersectionObserver" in window &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+    const elements = document.querySelectorAll(
+        ".section-title h2, .section-title p, " +
+        ".cv-about-image, #about .content, " +
+        ".cv-skill, .resume-item, .cv-project, " +
+        ".cv-subheading, .table-responsive, " +
+        ".cv-list-card, .cv-media-card, .cv-contact"
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("ld10-reveal");
+            } else {
+                entry.target.classList.remove("ld10-reveal");
+            }
+        });
+    }, { threshold: 0 });
+
+    elements.forEach((element) => {
+        observer.observe(element);
+    });
+}
