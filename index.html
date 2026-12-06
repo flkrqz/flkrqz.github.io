@@ -81,45 +81,126 @@
 <div class="col-md-6 col-lg-3"><div class="cv-skill"><i class="bi bi-github"></i><h3>GitHub</h3><p>Projektų failų saugojimas</p></div></div>
 </div></div>
 </section>
-KompetencijÅ³ paÅ¾anga
 
-Keiskite Ä¯gÅ«dÅ¾iÅ³ bÅ«senas, rinkite XP ir atrakinkite pasiekimus.
+<section class="section" id="progress">
 
-1 lygio personaÅ¾as
-Lygis 1 / 4
-Pradedantysis
+    <div class="container section-title">
+        <h2>Kompetencijų pažanga</h2>
+        <p>Keiskite įgūdžių būsenas, rinkite XP ir atrakinkite pasiekimus.</p>
+    </div>
 
-0 XP
-Progresas iki kito lygio 0 / 50 XP Â· 0%
-0Visi Ä¯gÅ«dÅ¾iai
-0Atlikta
-0%Bendra paÅ¾anga
-Ä®gÅ«dÅ¾iÅ³ progreso lenta
+    <div class="container">
 
-Planuojama
+        <div class="ld12-profile">
 
-Mokomasi
+            <img id="ld12-avatar"
+                 src="assets/img/ld12-level-1.svg"
+                 alt="1 lygio personažas">
 
-Atlikta
+            <div class="ld12-profile-info">
 
-Pasiekimai
+                <span id="ld12-level">Lygis 1 / 4</span>
 
-Ä®gÅ«dÅ¾iÅ³ atradÄ—jas
+                <h3 id="ld12-rank">Pradedantysis</h3>
 
-Atlikti bent 1 Ä¯gÅ«dÄ¯.
+                <div id="ld12-xp">0 XP</div>
 
-UÅ¾rakinta
-Ä®gÅ«dÅ¾iÅ³ meistras
+                <div class="ld12-progress-label">
+                    <span>Progresas iki kito lygio</span>
+                    <span id="ld12-progress-text">0 / 50 XP · 0%</span>
+                </div>
 
-Atlikti bent 4 Ä¯gÅ«dÅ¾ius.
+                <div id="ld12-track"
+                     role="progressbar"
+                     aria-label="Lygio progresas"
+                     aria-valuemin="0"
+                     aria-valuemax="100"
+                     aria-valuenow="0">
 
-UÅ¾rakinta
-Ä®gÅ«dÅ¾iÅ³ ekspertas
+                    <div id="ld12-bar"></div>
 
-Pasiekti 4 lygÄ¯.
+                </div>
 
-UÅ¾rakinta
-Atkurti pradinÄ™ bÅ«senÄ…
+            </div>
+
+        </div>
+
+        <div class="ld12-stats">
+
+            <div>
+                <strong id="ld12-total">0</strong>
+                <span>Visi įgūdžiai</span>
+            </div>
+
+            <div>
+                <strong id="ld12-completed">0</strong>
+                <span>Atlikta</span>
+            </div>
+
+            <div>
+                <strong id="ld12-percent">0%</strong>
+                <span>Bendra pažanga</span>
+            </div>
+
+        </div>
+
+        <h3 class="ld12-heading">Įgūdžių progreso lenta</h3>
+
+        <div class="ld12-board">
+
+            <div class="ld12-column">
+                <h3>Planuojama</h3>
+                <div id="ld12-planned"></div>
+            </div>
+
+            <div class="ld12-column">
+                <h3>Mokomasi</h3>
+                <div id="ld12-learning"></div>
+            </div>
+
+            <div class="ld12-column">
+                <h3>Atlikta</h3>
+                <div id="ld12-done"></div>
+            </div>
+
+        </div>
+
+        <h3 class="ld12-heading">Pasiekimai</h3>
+
+        <div class="ld12-achievements">
+
+            <article class="ld12-achievement">
+                <i class="bi bi-star"></i>
+                <h4>Įgūdžių atradėjas</h4>
+                <p>Atlikti bent 1 įgūdį.</p>
+                <span class="ld12-lock">Užrakinta</span>
+            </article>
+
+            <article class="ld12-achievement">
+                <i class="bi bi-award"></i>
+                <h4>Įgūdžių meistras</h4>
+                <p>Atlikti bent 4 įgūdžius.</p>
+                <span class="ld12-lock">Užrakinta</span>
+            </article>
+
+            <article class="ld12-achievement">
+                <i class="bi bi-trophy"></i>
+                <h4>Įgūdžių ekspertas</h4>
+                <p>Pasiekti 4 lygį.</p>
+                <span class="ld12-lock">Užrakinta</span>
+            </article>
+
+        </div>
+
+        <button type="button" id="ld12-reset">
+            <i class="bi bi-arrow-counterclockwise"></i>
+            Atkurti pradinę būseną
+        </button>
+
+    </div>
+
+</section>
+
 <section class="resume section" id="resume">
 <div class="container section-title" data-aos="fade-up"><h2>Studijos ir patirtis</h2><p>Studijos, profesinė patirtis ir mokomieji darbai.</p></div>
 <div class="container"><div class="row gy-4">
