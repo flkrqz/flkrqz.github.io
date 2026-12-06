@@ -15,7 +15,7 @@
 <link href="assets/vendor/aos/aos.css" rel="stylesheet"/>
 <link href="assets/css/main.css" rel="stylesheet"/>
 <link href="assets/css/cv-custom.css" rel="stylesheet"/>
-<link href="assets/css/custom.css" rel="stylesheet"/>
+<link href="assets/css/custom.css?v=10" rel="stylesheet"/>
 </head>
 <body class="index-page">
 <header class="header d-flex flex-column justify-content-center" id="header">
@@ -117,7 +117,156 @@
 <p class="cv-source">Šaltinis: <a href="https://pixabay.com/sound-effects/quartz-clock-ticking-one-minute-253102/" rel="noopener noreferrer" target="_blank">Pixabay</a></p></div></div>
 </div></div>
 </div></section>
+
 <section class="contact section" id="contact">
+
+    <div class="container section-title" data-aos="fade-up">
+        <h2>Kontaktai</h2>
+        <p>Informacija apie mano gyvenamą vietovę ir profesinius interesus.</p>
+    </div>
+
+    <div class="container">
+
+        <div class="row gy-4 justify-content-center">
+
+            <div class="col-md-6">
+                <div class="cv-contact">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                        <h3>Miestas</h3>
+                        <p>Vilnius, Lietuva</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="cv-contact">
+                    <i class="bi bi-envelope"></i>
+                    <div>
+                        <h3>El. paštas</h3>
+                        <p>
+                            <a href="mailto:j.kozenevski@stud.vilniustech.lt">
+                                j.kozenevski@stud.vilniustech.lt
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- LD11 – kontaktų forma -->
+
+        <div class="ld11-form-card">
+
+            <h3>Susisiekite su manimi</h3>
+
+            <p>Užpildykite kontaktinę formą ir įvertinkite mano svetainę.</p>
+
+            <form id="ld11-form" novalidate>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 ld11-field">
+                        <label for="vardas">Vardas *</label>
+                        <input type="text" id="vardas" name="vardas"
+                               placeholder="Įveskite vardą" required>
+                        <small class="ld11-error" id="vardas-error"></small>
+                    </div>
+
+                    <div class="col-md-6 ld11-field">
+                        <label for="pavarde">Pavardė *</label>
+                        <input type="text" id="pavarde" name="pavarde"
+                               placeholder="Įveskite pavardę" required>
+                        <small class="ld11-error" id="pavarde-error"></small>
+                    </div>
+
+                    <div class="col-md-6 ld11-field">
+                        <label for="pastas">El. paštas *</label>
+                        <input type="email" id="pastas" name="pastas"
+                               placeholder="vardas@email.lt" required>
+                        <small class="ld11-error" id="pastas-error"></small>
+                    </div>
+
+                    <div class="col-md-6 ld11-field">
+                        <label for="telefonas">Telefono numeris *</label>
+                        <input type="tel" id="telefonas" name="telefonas"
+                               placeholder="+370 6xx xxxxx"
+                               inputmode="numeric" maxlength="14" required>
+                        <small class="ld11-error" id="telefonas-error"></small>
+                    </div>
+
+                    <div class="col-12 ld11-field">
+                        <label for="adresas">Adresas *</label>
+                        <input type="text" id="adresas" name="adresas"
+                               placeholder="Miestas, gatvė, namo numeris" required>
+                        <small class="ld11-error" id="adresas-error"></small>
+                    </div>
+
+                </div>
+
+                <div class="ld11-ratings">
+
+                    <h4>Svetainės vertinimas</h4>
+                    <p>Įvertinkite kiekvieną klausimą nuo 1 iki 10.</p>
+
+                    <div class="ld11-field">
+                        <label for="dizainas">
+                            1. Kaip vertinate svetainės dizainą?
+                        </label>
+                        <input type="number" id="dizainas" name="dizainas"
+                               min="1" max="10" step="1"
+                               placeholder="1–10" required>
+                        <small class="ld11-error" id="dizainas-error"></small>
+                    </div>
+
+                    <div class="ld11-field">
+                        <label for="patogumas">
+                            2. Ar patogu naudotis svetaine?
+                        </label>
+                        <input type="number" id="patogumas" name="patogumas"
+                               min="1" max="10" step="1"
+                               placeholder="1–10" required>
+                        <small class="ld11-error" id="patogumas-error"></small>
+                    </div>
+
+                    <div class="ld11-field">
+                        <label for="turinys">
+                            3. Kaip vertinate svetainės turinį?
+                        </label>
+                        <input type="number" id="turinys" name="turinys"
+                               min="1" max="10" step="1"
+                               placeholder="1–10" required>
+                        <small class="ld11-error" id="turinys-error"></small>
+                    </div>
+
+                </div>
+
+                <div class="ld11-buttons">
+                    <button type="submit" id="ld11-send" disabled>
+                        Siųsti <i class="bi bi-send"></i>
+                    </button>
+
+                    <button type="button" id="ld11-clear">
+                        Išvalyti <i class="bi bi-trash"></i>
+                    </button>
+                </div>
+
+            </form>
+
+            <div id="ld11-result" class="ld11-result"
+                 aria-live="polite" hidden>
+                <h4>Pateikti duomenys</h4>
+                <div id="ld11-data"></div>
+                <div id="ld11-average"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 <div class="container section-title" data-aos="fade-up"><h2>Kontaktai</h2><p>Informacija apie mano gyvenamą vietovę ir profesinius interesus.</p></div>
 <div class="container"><div class="row gy-4 justify-content-center">
 <div class="col-md-6"><div class="cv-contact"><i class="bi bi-geo-alt"></i><div><h3>Miestas</h3><p>Vilnius, Lietuva</p></div></div></div>
@@ -134,5 +283,8 @@
 <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 <script src="assets/vendor/waypoints/noframework.waypoints.js"></script><script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script><script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script><script src="assets/vendor/swiper/swiper-bundle.min.js"></script><script src="assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/custom.js"></script>
+
 </body>
 </html>

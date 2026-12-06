@@ -1425,3 +1425,176 @@ main li,
 main p {
     margin-bottom: 15px;
 }
+
+
+
+.ld11-form-card {
+    margin-top: 35px;
+    padding: 35px;
+    background: linear-gradient(135deg, #1d173b, #151229);
+    border: 1px solid #543879;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px #00000030;
+}
+
+.ld11-form-card h3,
+.ld11-form-card h4 {
+    color: #f3eaff;
+    margin-bottom: 15px;
+}
+
+.ld11-form-card p {
+    color: #bdb5d7;
+}
+
+
+.ld11-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ld11-field label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #e4d7ff;
+}
+
+.ld11-field input {
+    width: 100%;
+    padding: 14px 16px;
+    background: #100e24;
+    border: 1px solid #4d396d;
+    border-radius: 9px;
+    outline: none;
+    color: #f3eaff;
+    font-size: 15px;
+    transition: border-color 0.25s,
+                box-shadow 0.25s;
+    color-scheme: dark;
+}
+
+.ld11-field input::placeholder {
+    color: #827898;
+}
+
+.ld11-field input:focus {
+    border-color: #c084fc;
+    box-shadow: 0 0 15px #a855f733;
+}
+
+
+.ld11-field input.ld11-invalid {
+    border-color: #ff657d;
+    box-shadow: 0 0 12px #ff657d25;
+}
+
+.ld11-error {
+    color: #ff899b;
+    font-size: 12px;
+    min-height: 16px;
+}
+
+
+.ld11-ratings {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #493569;
+}
+
+.ld11-ratings .ld11-field {
+    margin-bottom: 18px;
+}
+
+.ld11-ratings input {
+    max-width: 150px;
+}
+
+
+.ld11-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.ld11-buttons button {
+    padding: 13px 28px;
+    border: 1px solid #a875f5;
+    border-radius: 9px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#ld11-send {
+    background: linear-gradient(
+        135deg, #9253ed, #5531b8
+    );
+    box-shadow: 0 0 18px #a855f740;
+}
+
+#ld11-send:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px #a855f780;
+}
+
+#ld11-send:disabled {
+    background: #302544;
+    color: #827590;
+    border-color: #4a3a60;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+#ld11-clear {
+    background: transparent;
+}
+
+#ld11-clear:hover {
+    background: #392459;
+}
+
+
+.ld11-result {
+    margin-top: 30px;
+    padding: 25px;
+    background: #15112e;
+    border: 1px solid #9866dd;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #a855f720;
+    overflow-wrap: anywhere;
+}
+
+.ld11-result[hidden] {
+    display: none;
+}
+
+#ld11-data p {
+    margin-bottom: 8px;
+    color: #ddd2f3;
+}
+
+#ld11-average {
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid #8e5fd1;
+    border-radius: 9px;
+    background: #30204f;
+    color: #d9b4ff;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+
+@media (max-width: 767px) {
+    .ld11-form-card {
+        padding: 20px;
+    }
+
+    .ld11-buttons button {
+        flex: 1;
+    }
+}
