@@ -1598,3 +1598,45 @@ main p {
         flex: 1;
     }
 }
+.ld12-skill h4 { font-size: 15px; color: #f1e7ff; margin: 0 0 7px; overflow-wrap: anywhere; }
+.ld12-skill-xp { display: block; color: #d5adff; font-size: 13px; margin-bottom: 12px; }
+.ld12-skill select {
+    width: 100%; padding: 9px;
+    border: 1px solid #694c93;
+    border-radius: 7px;
+    color: #f0e4ff; background: #14112b;
+    color-scheme: dark; font-size: 13px;
+}
+.ld12-skill select:focus-visible, #ld12-reset:focus-visible {
+    outline: 2px solid #d5adff; outline-offset: 3px;
+}
+.ld12-empty { color: #9487ad; font-size: 13px; }
+.ld12-achievement { opacity: .6; transition: opacity .3s, border-color .3s, background .3s; }
+.ld12-achievement > i { font-size: 30px; color: #b8a7ce; }
+.ld12-achievement h4 { color: #efe7ff; margin: 12px 0; font-size: 16px; }
+.ld12-achievement p { font-size: 13px; color: #c3b9dc; }
+.ld12-lock { font-size: 12px; color: #bfb0d7; }
+.ld12-achievement.unlocked {
+    opacity: 1; border-color: #bc84ff;
+    background: linear-gradient(135deg, #392253, #21183b);
+    box-shadow: 0 0 20px #a855f733;
+}
+.ld12-achievement.unlocked > i { color: #e0b5ff; }
+.ld12-achievement.unlocked .ld12-lock { color: #8de1b6; }
+#ld12-reset {
+    margin-top: 22px; padding: 10px 20px;
+    border: 1px solid #9364d4; border-radius: 9px;
+    background: transparent; color: #eee5ff;
+}
+#ld12-reset:hover { background: #38244f; }
+@media (max-width: 767px) {
+    #progress .ld12-profile { flex-direction: column; align-items: stretch; padding: 20px; gap: 15px; }
+    #ld12-avatar { align-self: center; width: 100px; height: 100px; }
+    .ld12-board, .ld12-achievements { grid-template-columns: 1fr; }
+    .ld12-stats { gap: 8px; }
+    .ld12-stats > div { padding: 12px 4px; }
+    .ld12-stats span { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #ld12-bar, .ld12-achievement, .ld12-skill { transition: none; }
+}
